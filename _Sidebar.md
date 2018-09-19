@@ -11,8 +11,8 @@
 ### 基本功能
 * [收起菜单](https://github.com/shaojiepeng/layui-treetable/wiki/%E6%94%B6%E8%B5%B7%E8%8F%9C%E5%8D%95)
 * [展开菜单](https://github.com/shaojiepeng/layui-treetable/wiki/%E5%B1%95%E5%BC%80%E8%8F%9C%E5%8D%95)
-* [获取checbox选中的节点信息](https://github.com/shaojiepeng/layui-treetable/wiki/%E8%8E%B7%E5%8F%96checbox%E9%80%89%E4%B8%AD%E7%9A%84%E8%8A%82%E7%82%B9%E4%BF%A1%E6%81%AF)
-* [获取某节点信息](https://github.com/shaojiepeng/layui-treetable/wiki/%E8%8E%B7%E5%8F%96%E6%9F%90%E8%8A%82%E7%82%B9%E4%BF%A1%E6%81%AF)
+* [获取选中节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E8%8E%B7%E5%8F%96checbox%E9%80%89%E4%B8%AD%E7%9A%84%E8%8A%82%E7%82%B9%E4%BF%A1%E6%81%AF)
+* [获取节点信息](https://github.com/shaojiepeng/layui-treetable/wiki/%E8%8E%B7%E5%8F%96%E6%9F%90%E8%8A%82%E7%82%B9%E4%BF%A1%E6%81%AF)
 * [添加节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E6%B7%BB%E5%8A%A0%E8%8A%82%E7%82%B9)
 
 # 更新日志
