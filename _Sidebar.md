@@ -16,8 +16,8 @@
 * [获取所有节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9)
 ### 编辑功能
 * [添加节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E6%B7%BB%E5%8A%A0%E8%8A%82%E7%82%B9)
-* [编辑节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E6%B7%BB%E5%8A%A0%E8%8A%82%E7%82%B9)
-* [删除节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E6%B7%BB%E5%8A%A0%E8%8A%82%E7%82%B9)
+* [编辑节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E7%BC%96%E8%BE%91%E8%8A%82%E7%82%B9)
+* [删除节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E5%88%A0%E9%99%A4%E8%8A%82%E7%82%B9)
 
 # 更新日志
 
