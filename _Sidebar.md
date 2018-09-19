@@ -14,9 +14,10 @@
 * [获取选中节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E8%8E%B7%E5%8F%96checbox%E9%80%89%E4%B8%AD%E7%9A%84%E8%8A%82%E7%82%B9%E4%BF%A1%E6%81%AF)
 * [获取节点信息](https://github.com/shaojiepeng/layui-treetable/wiki/%E8%8E%B7%E5%8F%96%E6%9F%90%E8%8A%82%E7%82%B9%E4%BF%A1%E6%81%AF)
 * [获取所有节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9)
-
-
+### 编辑功能
 * [添加节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E6%B7%BB%E5%8A%A0%E8%8A%82%E7%82%B9)
+* [编辑节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E6%B7%BB%E5%8A%A0%E8%8A%82%E7%82%B9)
+* [删除节点](https://github.com/shaojiepeng/layui-treetable/wiki/%E6%B7%BB%E5%8A%A0%E8%8A%82%E7%82%B9)
 
 # 更新日志
 
