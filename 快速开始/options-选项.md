@@ -1,10 +1,10 @@
 ### 核心方法
 
-语法: layui.treeGird(options);
+语法: layui.treetable(options);
 
 ```
-layui.use('tree', function(){
-  layui.treeGird(options);
+layui.use(['form', 'treetable', 'layer'], function(){
+  layui.treetable(options);
 });
 ```
 
