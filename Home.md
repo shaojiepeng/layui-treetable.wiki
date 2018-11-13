@@ -1,4 +1,4 @@
-### layui-treeGird
+### layui-treetable
 
 首先介绍一下[layui](https://www.layui.com/)，是一个模块化前端UI框架，遵循原生HTML/CSS/JS的书写与组织形式，门槛极低，拿来即用。
 
